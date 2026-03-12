@@ -18,6 +18,7 @@ import java.util.stream.Collectors;
 
 public class EndToEndTest {
     public static void main(String[] args) throws InterruptedException {
+        //Just comment to test automation CICD
         //Add Webdriver manager dependency
         WebDriverManager.chromedriver().setup();
         WebDriver driver = new ChromeDriver();
