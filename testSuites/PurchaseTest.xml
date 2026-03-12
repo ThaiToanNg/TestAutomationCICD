@@ -1,0 +1,21 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite parallel="tests" name="Suite">
+    <groups>
+        <run>
+            <include name="Purchase"/>
+        </run>
+    </groups>
+    <listeners>
+        <listener class-name="ueh.testcomponents.Listeners"/>
+    </listeners>
+    <test thread-count="5" name="Submit order test">
+        <classes>
+            <class name="ueh.test.EndToEndTest2"/>
+        </classes>
+    </test>
+    <test thread-count="5" name="Error casse">
+        <classes>
+            <class name="ueh.test.ErrorCaseTest"/>
+        </classes>
+    </test>
+</suite>
